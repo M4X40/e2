@@ -173,7 +173,7 @@ This will deal 2 damage to any hostile mob it hooks onto.
 +---------------------+----------------+
 | Can hook to blocks? | No             |
 +---------------------+----------------+
-| Damages enemies?    | No             |
+| Damages enemies?    | Hostiles only  |
 +---------------------+----------------+
 | Health limit        | >= 80          |
 +---------------------+----------------+
@@ -183,7 +183,7 @@ Ability Description
 
 The Whiplash has the ability to Pull entities to you. Left-clicking will send a Rope-bound spear flying in the direction you're looking. When it attaches to an entity, it will be pulled quickly straight towards you.
 
-This won't deal any damage, and you may be attacked in the process, but now you're close range, right?
+This will deal 2 damage to any hostile mob it hooks onto, but you may be attacked in the process. Now you're close range though, right?
 
 
 Demo
