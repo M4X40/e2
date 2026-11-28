@@ -40,17 +40,17 @@ Stat Overview: Knuckleblaster
 
 Stat Overview: Whiplash
 =======================
-+------------------------+---------------------------------------------------+
-| Damage                 | N/A                                               |
-+------------------------+---------------------------------------------------+
-| Swing Speed            | N/A                                               |
-+------------------------+---------------------------------------------------+
-| Durability             | Infinite                                          |
-+------------------------+---------------------------------------------------+
-| Hold Style             | Two-Handed                                        |
-+------------------------+---------------------------------------------------+
-| Passive: ???           | Swiftness 2, Jump Boost 2, Fall-Damage Immunity   |
-+------------------------+---------------------------------------------------+
++--------------------------+---------------------------------------------------+
+| Damage                   | N/A                                               |
++--------------------------+---------------------------------------------------+
+| Swing Speed              | N/A                                               |
++--------------------------+---------------------------------------------------+
+| Durability               | Infinite                                          |
++--------------------------+---------------------------------------------------+
+| Hold Style               | Two-Handed                                        |
++--------------------------+---------------------------------------------------+
+| Passive: Clair De Soleil | Swiftness 2, Jump Boost 2, Fall-Damage Immunity   |
++--------------------------+---------------------------------------------------+
 
 
 Ability: Weapon Swap
@@ -112,13 +112,13 @@ Ability Quick-Guide
 -------------------
 
 +----------+-----------------------+
-| Ability  | Knuckle Blast         |
+| Ability  | Shockwave             |
 +----------+-----------------------+
 | Keybind  | Right-Click           |
 +----------+-----------------------+
 | Cooldown | 4s (80t)              |
 +----------+-----------------------+
-| Radius   | 8 blocks?             |
+| Radius   | 6                     |
 +----------+-----------------------+
 | Damage   | 8 (Armor Piercing)    |
 +----------+-----------------------+
@@ -129,7 +129,7 @@ Ability Quick-Guide
 Ability Description
 -------------------
 
-The Knuckleblaster has the ability to, well, Knucle Blast. When right-clicking, blast away all enemies within 8? blocks, dealing 8 armor piercing damage and inflicting slowness 1 for 15s.
+The Knuckleblaster has the ability to create a shockwave. When right-clicking, blast away all enemies within 8? blocks, dealing 8 armor piercing damage and inflicting slowness 1 for 15s.
 
 When the cooldown ends, you will hear shotgun shells loading, signaling the ability can be used again.
 
@@ -141,7 +141,7 @@ Ability Quick-Guide
 -------------------
 
 +-------------------------+--------------------------------+
-| Ability                 | Grapple                        |
+| Ability                 | Hookpoint                      |
 +-------------------------+--------------------------------+
 | Keybind                 | Right-Click                    |
 +-------------------------+--------------------------------+
@@ -159,11 +159,11 @@ Ability Description
 
 The Whiplash has the ability to Grapple to blocks and entities. Holding Right-Click will send a Rope-bound spear flying in the direction you're looking. When it attaches to a block or enemy, you will be pulled quickly straight towards whatever you hooked.
 
-This will deal 3? damage to any hostile mob it hooks onto.
+This will deal 2 damage to any hostile mob it hooks onto.
 
 
 +---------------------+----------------+
-| Ability             | Get Over Here! |
+| Ability             | Reel In        |
 +---------------------+----------------+
 | Keybind             | Left-Click     |
 +---------------------+----------------+
